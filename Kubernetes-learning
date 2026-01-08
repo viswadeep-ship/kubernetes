@@ -1,0 +1,3 @@
+Kubernetes has 2 types
+1. control plane or master (manages the cluster)
+2. Worker nodes(Runs application)
